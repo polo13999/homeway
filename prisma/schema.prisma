@@ -1,0 +1,195 @@
+// Homeway - 台灣土地與房屋出租買賣平台
+// Prisma schema (PostgreSQL / Neon)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("POSTGRES_PRISMA_URL")
+  directUrl = env("POSTGRES_URL_NON_POOLING")
+}
+
+// ---------- Enums ----------
+
+enum UserRole {
+  USER // 一般用戶
+  OWNER // 屋主 / 地主
+  AGENT // 仲介
+  ADMIN // 管理員
+}
+
+enum PropertyType {
+  LAND // 土地
+  RESIDENTIAL // 住宅
+  SHOP // 店面
+  OFFICE // 商辦
+  FACTORY // 廠房
+  FARMLAND // 農地
+}
+
+enum TransactionType {
+  RENT // 出租
+  SALE // 出售
+}
+
+enum ListingStatus {
+  DRAFT // 草稿
+  PENDING // 待審核
+  ACTIVE // 已上架
+  REJECTED // 已退件
+  ARCHIVED // 已下架
+}
+
+enum InquiryStatus {
+  OPEN // 待處理
+  REPLIED // 已回覆
+  CLOSED // 已結案
+}
+
+enum ReportStatus {
+  PENDING // 待處理
+  REVIEWING // 審理中
+  RESOLVED // 已處理
+  DISMISSED // 已駁回
+}
+
+// ---------- Models ----------
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  name         String
+  phone        String?
+  role         UserRole @default(USER)
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  listings         Listing[]  @relation("ListingOwner")
+  favorites        Favorite[]
+  sentInquiries    Inquiry[]  @relation("InquiryFromUser")
+  receivedInquiries Inquiry[] @relation("InquiryToUser")
+  reports          Report[]   @relation("ReportReporter")
+  reviewedListings Listing[]  @relation("ListingReviewer")
+
+  @@index([role])
+}
+
+model Listing {
+  id              String          @id @default(cuid())
+  title           String
+  description     String
+  propertyType    PropertyType
+  transactionType TransactionType
+  status          ListingStatus   @default(DRAFT)
+
+  // 價格 (以整數儲存,單位為新台幣元;出租為月租)
+  price           BigInt
+  // 坪數
+  areaPing        Float?
+
+  // 地址 / 位置
+  city            String // 縣市
+  district        String // 鄉鎮市區
+  address         String?
+  latitude        Float?
+  longitude       Float?
+
+  // 房屋規格 (適用住宅類)
+  rooms           Int?
+  bathrooms       Int?
+  floor           Int?
+  totalFloors     Int?
+
+  // 擁有者
+  ownerId         String
+  owner           User            @relation("ListingOwner", fields: [ownerId], references: [id], onDelete: Cascade)
+
+  // 審核
+  reviewerId      String?
+  reviewer        User?           @relation("ListingReviewer", fields: [reviewerId], references: [id])
+  reviewNote      String?
+  reviewedAt      DateTime?
+  publishedAt     DateTime?
+
+  viewCount       Int             @default(0)
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
+
+  images          ListingImage[]
+  favorites       Favorite[]
+  inquiries       Inquiry[]
+  reports         Report[]
+
+  @@index([status])
+  @@index([propertyType])
+  @@index([transactionType])
+  @@index([city, district])
+  @@index([ownerId])
+  @@index([status, propertyType, transactionType])
+}
+
+model ListingImage {
+  id        String   @id @default(cuid())
+  listingId String
+  listing   Listing  @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  url       String
+  alt       String?
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+
+  @@index([listingId])
+}
+
+model Favorite {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  listingId String
+  listing   Listing  @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([userId, listingId])
+  @@index([userId])
+  @@index([listingId])
+}
+
+model Inquiry {
+  id         String        @id @default(cuid())
+  listingId  String
+  listing    Listing       @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  fromUserId String
+  fromUser   User          @relation("InquiryFromUser", fields: [fromUserId], references: [id], onDelete: Cascade)
+  toUserId   String
+  toUser     User          @relation("InquiryToUser", fields: [toUserId], references: [id], onDelete: Cascade)
+  message    String
+  contactName String
+  contactPhone String?
+  contactEmail String?
+  status     InquiryStatus @default(OPEN)
+  createdAt  DateTime      @default(now())
+  updatedAt  DateTime      @updatedAt
+
+  @@index([toUserId, status])
+  @@index([listingId])
+}
+
+model Report {
+  id         String       @id @default(cuid())
+  listingId  String
+  listing    Listing      @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  reporterId String
+  reporter   User         @relation("ReportReporter", fields: [reporterId], references: [id], onDelete: Cascade)
+  reason     String
+  detail     String?
+  status     ReportStatus @default(PENDING)
+  handledNote String?
+  createdAt  DateTime     @default(now())
+  updatedAt  DateTime     @updatedAt
+
+  @@index([status])
+  @@index([listingId])
+}

@@ -1,0 +1,145 @@
+{
+  "brand": {
+    "name": "Homeway",
+    "tagline": "Taiwan Land & Property Rental / Sales Platform"
+  },
+  "nav": {
+    "home": "Home",
+    "listings": "Search",
+    "dashboard": "My Listings",
+    "admin": "Admin",
+    "login": "Log in",
+    "register": "Sign up",
+    "logout": "Log out"
+  },
+  "home": {
+    "heroTitle": "Find your ideal land and property",
+    "heroSubtitle": "Land, residential, retail, office, factory and farmland — professional matching for rentals and sales.",
+    "searchPlaceholder": "Search by area or keyword",
+    "searchButton": "Search",
+    "featured": "Featured listings",
+    "viewAll": "View all listings",
+    "categories": "Categories"
+  },
+  "listings": {
+    "title": "Search Listings",
+    "resultsCount": "{count} listings found",
+    "empty": "No listings match your criteria",
+    "loadMore": "Load more",
+    "filters": "Filters",
+    "keyword": "Keyword",
+    "propertyType": "Property type",
+    "transactionType": "Transaction",
+    "city": "City",
+    "sort": "Sort",
+    "all": "All",
+    "clear": "Clear filters"
+  },
+  "propertyType": {
+    "LAND": "Land",
+    "RESIDENTIAL": "Residential",
+    "SHOP": "Retail",
+    "OFFICE": "Office",
+    "FACTORY": "Factory",
+    "FARMLAND": "Farmland"
+  },
+  "transactionType": {
+    "RENT": "Rent",
+    "SALE": "Sale"
+  },
+  "sort": {
+    "NEWEST": "Newest",
+    "PRICE_ASC": "Price: low to high",
+    "PRICE_DESC": "Price: high to low"
+  },
+  "status": {
+    "DRAFT": "Draft",
+    "PENDING": "Pending",
+    "ACTIVE": "Active",
+    "REJECTED": "Rejected",
+    "ARCHIVED": "Archived"
+  },
+  "detail": {
+    "area": "Area",
+    "ping": "ping",
+    "rooms": "BR",
+    "bathrooms": "BA",
+    "floor": "Floor",
+    "views": "Views",
+    "location": "Location",
+    "contactOwner": "Contact lister",
+    "favorite": "Save",
+    "favorited": "Saved",
+    "report": "Report",
+    "monthlyRent": "Monthly rent",
+    "totalPrice": "Total price"
+  },
+  "contact": {
+    "title": "Contact lister",
+    "name": "Your name",
+    "phone": "Phone",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send inquiry",
+    "success": "Inquiry sent. The lister will contact you soon.",
+    "loginRequired": "Please log in to send an inquiry"
+  },
+  "auth": {
+    "loginTitle": "Log in to Homeway",
+    "registerTitle": "Sign up for Homeway",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "phone": "Phone (optional)",
+    "role": "Account type",
+    "loginButton": "Log in",
+    "registerButton": "Sign up",
+    "toRegister": "No account? Sign up",
+    "toLogin": "Have an account? Log in",
+    "roleUser": "General user",
+    "roleOwner": "Owner / Landlord",
+    "roleAgent": "Agent"
+  },
+  "dashboard": {
+    "title": "My Listings",
+    "newListing": "New listing",
+    "myListings": "My listings",
+    "inquiries": "Received inquiries",
+    "noListings": "No listings yet",
+    "edit": "Edit",
+    "submit": "Submit",
+    "delete": "Delete",
+    "archive": "Archive"
+  },
+  "form": {
+    "title": "Title",
+    "description": "Description",
+    "price": "Price (TWD)",
+    "area": "Area (ping)",
+    "district": "District",
+    "address": "Address (optional)",
+    "rooms": "Rooms",
+    "bathrooms": "Bathrooms",
+    "floor": "Floor",
+    "totalFloors": "Total floors",
+    "save": "Save",
+    "cancel": "Cancel",
+    "saved": "Saved"
+  },
+  "admin": {
+    "title": "Admin",
+    "pending": "Pending review",
+    "reports": "Reports",
+    "noPending": "No listings pending review",
+    "noReports": "No reports",
+    "approve": "Approve",
+    "reject": "Reject",
+    "reviewNote": "Review note",
+    "reason": "Reason"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "back": "Back"
+  }
+}

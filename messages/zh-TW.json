@@ -1,0 +1,145 @@
+{
+  "brand": {
+    "name": "Homeway",
+    "tagline": "台灣土地與房屋 出租買賣平台"
+  },
+  "nav": {
+    "home": "首頁",
+    "listings": "物件搜尋",
+    "dashboard": "我的刊登",
+    "admin": "管理後台",
+    "login": "登入",
+    "register": "註冊",
+    "logout": "登出"
+  },
+  "home": {
+    "heroTitle": "找到理想的土地與房屋",
+    "heroSubtitle": "整合土地、住宅、店面、商辦、廠房、農地,專業媒合出租與買賣需求。",
+    "searchPlaceholder": "輸入地區、關鍵字搜尋",
+    "searchButton": "開始搜尋",
+    "featured": "精選物件",
+    "viewAll": "查看全部物件",
+    "categories": "物件分類"
+  },
+  "listings": {
+    "title": "物件搜尋",
+    "resultsCount": "共 {count} 筆物件",
+    "empty": "找不到符合條件的物件",
+    "loadMore": "載入更多",
+    "filters": "篩選條件",
+    "keyword": "關鍵字",
+    "propertyType": "物件類型",
+    "transactionType": "交易目的",
+    "city": "縣市",
+    "sort": "排序",
+    "all": "全部",
+    "clear": "清除篩選"
+  },
+  "propertyType": {
+    "LAND": "土地",
+    "RESIDENTIAL": "住宅",
+    "SHOP": "店面",
+    "OFFICE": "商辦",
+    "FACTORY": "廠房",
+    "FARMLAND": "農地"
+  },
+  "transactionType": {
+    "RENT": "出租",
+    "SALE": "出售"
+  },
+  "sort": {
+    "NEWEST": "最新刊登",
+    "PRICE_ASC": "價格由低到高",
+    "PRICE_DESC": "價格由高到低"
+  },
+  "status": {
+    "DRAFT": "草稿",
+    "PENDING": "待審核",
+    "ACTIVE": "已上架",
+    "REJECTED": "已退件",
+    "ARCHIVED": "已下架"
+  },
+  "detail": {
+    "area": "坪數",
+    "ping": "坪",
+    "rooms": "房",
+    "bathrooms": "衛",
+    "floor": "樓層",
+    "views": "瀏覽次數",
+    "location": "位置",
+    "contactOwner": "聯絡刊登者",
+    "favorite": "收藏",
+    "favorited": "已收藏",
+    "report": "檢舉物件",
+    "monthlyRent": "月租",
+    "totalPrice": "總價"
+  },
+  "contact": {
+    "title": "聯絡刊登者",
+    "name": "您的姓名",
+    "phone": "聯絡電話",
+    "email": "電子郵件",
+    "message": "訊息內容",
+    "send": "送出洽詢",
+    "success": "洽詢已送出,刊登者將盡快與您聯繫",
+    "loginRequired": "請先登入才能發送洽詢"
+  },
+  "auth": {
+    "loginTitle": "登入 Homeway",
+    "registerTitle": "註冊 Homeway",
+    "email": "電子郵件",
+    "password": "密碼",
+    "name": "姓名",
+    "phone": "聯絡電話(選填)",
+    "role": "帳號類型",
+    "loginButton": "登入",
+    "registerButton": "註冊",
+    "toRegister": "還沒有帳號?前往註冊",
+    "toLogin": "已有帳號?前往登入",
+    "roleUser": "一般用戶",
+    "roleOwner": "屋主 / 地主",
+    "roleAgent": "仲介"
+  },
+  "dashboard": {
+    "title": "我的刊登",
+    "newListing": "新增物件",
+    "myListings": "我的物件",
+    "inquiries": "收到的洽詢",
+    "noListings": "尚未刊登任何物件",
+    "edit": "編輯",
+    "submit": "送審",
+    "delete": "刪除",
+    "archive": "下架"
+  },
+  "form": {
+    "title": "標題",
+    "description": "物件描述",
+    "price": "價格(新台幣元)",
+    "area": "坪數",
+    "district": "鄉鎮市區",
+    "address": "地址(選填)",
+    "rooms": "房數",
+    "bathrooms": "衛浴數",
+    "floor": "所在樓層",
+    "totalFloors": "總樓層",
+    "save": "儲存",
+    "cancel": "取消",
+    "saved": "已儲存"
+  },
+  "admin": {
+    "title": "管理後台",
+    "pending": "待審核物件",
+    "reports": "檢舉處理",
+    "noPending": "目前沒有待審核物件",
+    "noReports": "目前沒有檢舉",
+    "approve": "核准上架",
+    "reject": "退件",
+    "reviewNote": "審核備註",
+    "reason": "檢舉原因"
+  },
+  "common": {
+    "loading": "載入中...",
+    "error": "發生錯誤",
+    "back": "返回"
+  }
+}
