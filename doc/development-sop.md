@@ -28,7 +28,9 @@
 - 使用者流程。
 - UI 結構。
 - API 規格。
+- GraphQL schema 與 operation 規劃。
 - 資料表或資料模型。
+- Prisma migration 規劃。
 - 錯誤狀態。
 - 空狀態。
 - 手機與桌面版規劃。
@@ -50,6 +52,7 @@
 - 錯誤流程。
 - 權限邊界。
 - 表單驗證。
+- GraphQL query、mutation 與必要 subscription。
 - 手機版與桌面版。
 - 搜尋與篩選結果。
 - 多國語言文案是否可替換。

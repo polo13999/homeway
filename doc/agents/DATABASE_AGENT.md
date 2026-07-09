@@ -10,6 +10,14 @@
 - 規劃搜尋與篩選需要的索引。
 - 維護資料欄位命名與型別。
 - 評估多國語言資料存放方式。
+- 使用 Prisma schema 管理資料模型。
+- 規劃 PostgreSQL 查詢效能與 migration 流程。
+
+## 指定技術
+
+- PostgreSQL。
+- Prisma ORM。
+- Prisma migration。
 
 ## 決策原則
 
@@ -17,6 +25,7 @@
 - 審核與檢舉紀錄需保留。
 - 價格、坪數、座標、地址需使用明確型別。
 - 資料表變更必須可追蹤。
+- GraphQL schema 與 Prisma schema 需保持語意一致，但不得直接暴露所有資料表欄位。
 
 ## 交付物
 
@@ -24,3 +33,4 @@
 - migration 規劃。
 - 索引建議。
 - 資料完整性規則。
+- Prisma schema 變更紀錄。

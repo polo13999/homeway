@@ -18,6 +18,8 @@ Homeway 是以台灣市場為核心的專業土地與房屋出租買賣平台。
 - `qa-checklist.md`：品質檢查清單。
 - `security-guidelines.md`：安全、隱私與審核準則。
 - `i18n-guidelines.md`：多國語言規劃與文案規則。
+- `technical-stack.md`：技術棧決策與採用範圍。
+- `graphql-guidelines.md`：GraphQL、Apollo 與 graphql-ws 開發準則。
 - `agents/`：各開發代理角色說明。
 
 ## 共識
@@ -27,3 +29,4 @@ Homeway 是以台灣市場為核心的專業土地與房屋出租買賣平台。
 - 初期交易深度：刊登與媒合。
 - 會員角色：一般用戶、屋主/地主、仲介、管理員。
 - 文件策略：以繁體中文作為主要協作語言，產品與技術設計需支援多國語言。
+- 技術方向：Next.js、TypeScript、Apollo GraphQL、graphql-ws、Prisma、PostgreSQL。

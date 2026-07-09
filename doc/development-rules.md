@@ -21,6 +21,9 @@
 - 表單欄位需有前端與後端雙層驗證。
 - API 錯誤訊息需一致，並避免洩漏內部資訊。
 - 日期、價格、面積、地址、語系都需明確格式化。
+- GraphQL schema、resolver、Prisma schema 與前端 operation 需同步維護。
+- graphql-ws subscription 只用於必要即時通知，且必須通過權限檢查。
+- 圖片上傳不直接放入 GraphQL payload，應使用獨立 upload flow。
 
 ## UI 規則
 
