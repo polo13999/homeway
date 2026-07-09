@@ -236,6 +236,14 @@ export const CREATE_INQUIRY_MUTATION = gql`
   }
 `
 
+export const CREATE_REPORT_MUTATION = gql`
+  mutation CreateReport($input: ReportInput!) {
+    createReport(input: $input) {
+      id
+    }
+  }
+`
+
 export const RESOLVE_REPORT_MUTATION = gql`
   mutation ResolveReport($id: ID!, $status: ReportStatus!, $note: String) {
     resolveReport(id: $id, status: $status, note: $note) {
