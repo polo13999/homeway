@@ -14,6 +14,7 @@ Homeway 是以台灣市場為核心的專業土地與房屋出租買賣平台。
 - `development-rules.md`：開發規則與決策原則。
 - `development-sop.md`：需求、設計、開發、測試、驗收、部署 SOP。
 - `mvp-roadmap.md`：MVP 階段路線圖。
+- `roadmap-log.md`：重大目標、改版與決策紀錄。
 - `data-model-notes.md`：資料模型初步規劃。
 - `qa-checklist.md`：品質檢查清單。
 - `security-guidelines.md`：安全、隱私與審核準則。
@@ -30,3 +31,4 @@ Homeway 是以台灣市場為核心的專業土地與房屋出租買賣平台。
 - 會員角色：一般用戶、屋主/地主、仲介、管理員。
 - 文件策略：以繁體中文作為主要協作語言，產品與技術設計需支援多國語言。
 - 技術方向：Next.js、TypeScript、Apollo GraphQL、graphql-ws、Prisma、PostgreSQL。
+- 重大目標、產品方向、技術架構或改版決策需同步更新 roadmap 紀錄。
